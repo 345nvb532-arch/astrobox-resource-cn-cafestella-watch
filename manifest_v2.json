@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "cn.cafestella.watch",
+    "restype": "quick_app",
+    "name": "星光咖啡馆与死神之蝶",
+    "description": "原版移植rpk\n采用的是其核的《魔女的夜宴》为引擎基础改编的\n进入个人线以选选项加好感决定个人线\nrpk做了特殊优化：为贴近原作在游戏里同一角色动作/表情以及场景变化时加入了交替渐进的代码\n在进入特殊CG时对话框颜色会像原作一样改变（除此之外都移植到位）\n*为了过审必须做成无H版，完整版在🐧：224262549\n*当前只有9P上机没问题，文件里做了适配代码，但是没有真机测试，如果出现花屏请反馈",
+    "preview": [
+      "media/宣传图 promo_9pro_dialogue.png",
+      "media/主页第一屏.png",
+      "media/动态配色，点亮对话氛围.webp"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/Image_1796550411721_435_edit_35735550384513.webp",
+    "author": [
+      {
+        "name": "lajbs",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.15.50-audit",
+      "file_name": "downloads/星光咖啡馆与死神之蝶_v1.15.50-audit.rpk",
+      "versionCode": 120
+    }
+  },
+  "ext": {}
+}
